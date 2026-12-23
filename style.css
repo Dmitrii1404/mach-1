@@ -23,7 +23,7 @@ b{font:normal 23px Arial}
 .copy{position:relative;z-index:2;width:45%;pointer-events:none}
 .copy :is(button,a){pointer-events:auto}
 .institution{font-size:13px;font-weight:750;line-height:1.2}
-.institution strong{font:900 italic 25px Unbounded;color:var(--blue);letter-spacing:-2px;border-block:2px solid;transform:skew(-12deg)}
+.institution img{display:block}
 .institution span{border-left:1px solid #abb5bf;padding-left:13px}
 h1,h2,h3{font-family:Unbounded,sans-serif;margin:0;letter-spacing:-.045em;line-height:1.16}
 h1{font-size:min(8.65vw,142px);letter-spacing:-.08em;transform:skew(-11deg);margin:32px 0 21px;line-height:1;font-weight:950;white-space:nowrap;word-spacing:-.12em}
@@ -84,7 +84,7 @@ label{display:block;margin-top:22px}
 nav{display:none;position:absolute;top:100%;left:0;width:100%;background:white;padding:22px 6%;box-shadow:0 20px 20px #0001;align-items:start;font-size:18px}
 nav.open{display:flex;flex-direction:column}
 .stage{padding:34px 0 64px;display:flex;flex-direction:column}.copy{display:contents}
-.institution{font-size:11px}.institution strong{font-size:21px}
+.institution{font-size:11px}.institution img{width:44px;height:44px}
 h1{font-size:17vw;margin:22px 0 0;align-self:start}
 .air{position:relative;inset:auto;transform:none;width:93%;margin:12px auto 26px;order:1}
 .copy h2{order:2;font-size:clamp(24px,5.5vw,36px)}.copy p{order:3;margin-top:14px}.actions{order:4;margin-top:22px;flex-wrap:wrap}
@@ -99,3 +99,4 @@ article{padding:22px}.choices,.cards,.people,#agenda{margin-top:28px}
 @media(max-width:450px){.actions a{font-size:13px;gap:4px}.actions{gap:12px}.actions .orange{padding:0 12px;height:48px}.copy p br{display:none}.bar{gap:6px}.event strong{min-width:55%}.event{font-size:16px}.people strong{font-size:15px}.people p{font-size:13px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 .model{aspect-ratio:1;height:auto;width:100%;margin-bottom:20px;mix-blend-mode:multiply}h1{letter-spacing:-.064em} @media(max-width:860px){.orbit{outline:none}}
+
