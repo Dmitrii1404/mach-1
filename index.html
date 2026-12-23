@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MACH 1 — Студенческое конструкторское бюро МАИ</title>
+<link rel="icon" href="mark.svg"><link rel="stylesheet" href="style.css">
+<script defer src="app.js"></script></head>
+<body id="top">
+<header><div class="wrap bar">
+<a class="brand" href="#top"><img src="mark.svg" alt="">MACH 1</a>
+<nav id="links"><a href="#about">О бюро</a><a href="#areas">Направления</a><a href="#projects">Проекты</a><a href="#events">Встречи</a><a href="#team">Команда</a></nav>
+<button class="dark join">Вступить <b>↗</b></button><button id="menu" aria-label="Меню" aria-expanded="false" aria-controls="links">☰</button>
+</div></header>
+<main>
+<div class="grid hero"><div class="wrap stage">
+<div class="copy">
+<div class="institution"><strong>МАИ</strong><span>Московский авиационный<br>институт</span></div>
+<h1>MACH <em>1</em></h1>
+<h2>От строчки кода<br>до первого полёта<span>.</span></h2>
+<p>Студенческое конструкторское бюро МАИ. <br>Вместе пишем код, собираем модели <br>и испытываем их в воздухе.</p>
+<div class="actions"><button class="orange join">Вступить в команду <b>↗</b></button><a href="#projects">Наши проекты <b>↓</b></a></div>
+</div>
+<div class="air">
+<div class="orbit"></div><img src="plane.png" alt="Модель самолёта с прозрачными панелями крыла и фюзеляжа">
+<button class="pin wing" aria-label="Устройство крыла">+</button>
+<button class="pin engine" aria-label="Устройство двигателя">+</button>
+<button class="pin cabin" aria-label="Устройство кабины">+</button>
+</div>
+<div class="strip"><a href="#about"><b>↓</b> Листайте вниз</a><span>Модель 01 &nbsp; / &nbsp; Экспериментальный самолёт</span><i></i></div>
+</div></div>
+<section class="wrap split" id="about"><div><small>01 &nbsp; / &nbsp; О бюро</small><h2>Знакомьтесь,<br>мы MACH 1<span>.</span></h2></div>
+<div><p>Мы объединяем студентов МАИ, которым интересно, как летает самолёт. Одни рисуют крыло, другие пишут симулятор, а на испытания выходим вместе.</p><p>Можно прийти без опыта. На первой встрече подберём задачу и напарника из команды.</p></div></section>
+<section class="wrap" id="areas"><small>02 &nbsp; / &nbsp; Направления</small><h2>Чем займёшься<span>?</span></h2><div class="split choices"><div id="options"></div><article class="grid" id="task" aria-live="polite"></article></div></section>
+<section class="wrap" id="projects"><small>03 &nbsp; / &nbsp; Проекты</small><h2>В работе<span>.</span></h2><div class="cards" id="models"></div></section>
+<section class="wrap" id="events"><small>04 &nbsp; / &nbsp; Встречи</small><h2>После пар<span>.</span></h2><div id="agenda"></div></section>
+<section class="wrap" id="team"><small>05 &nbsp; / &nbsp; Команда</small><h2>Кто на связи<span>?</span></h2><div class="people"></div></section>
+<div class="grid end"><section class="wrap"><small>06 &nbsp; / &nbsp; Набор в бюро</small><h2>К взлёту готов<span>?</span></h2><button class="orange join">Вступить в команду <b>↗</b></button><p>Учебная демонстрация. Данные не отправляются.</p></section></div>
+</main><footer class="wrap"><a class="brand" href="#top"><img src="mark.svg" alt="">MACH 1</a><span>М8О-409Б-23 · Учебный проект. Бюро и встречи вымышлены.</span><a href="#top">Наверх ↑</a></footer>
+<dialog aria-labelledby="title"><button id="close" aria-label="Закрыть">×</button><div id="content"></div></dialog>
+</body></html>
+
